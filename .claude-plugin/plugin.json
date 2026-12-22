@@ -3,5 +3,6 @@
   "version": "1.0.0",
   "description": "Improves your draft prompt before you send it: asks what is missing, rewrites it, and lets you choose.",
   "author": { "name": "Haidar" },
+  "license": "MIT",
   "types": "./types/index.d.ts"
 }

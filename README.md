@@ -30,3 +30,7 @@ claude plugin install prompt-master --marketplace haidermoulay3mk/prompt-master
 
 In the desktop app: click + next to the prompt box, then Plugins, Add marketplace with
 `haidermoulay3mk/prompt-master`, then Add plugin. Start a new session to see the button.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
