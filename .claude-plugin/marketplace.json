@@ -1,0 +1,13 @@
+{
+  "name": "prompt-master-local",
+  "owner": {
+    "name": "Haidar"
+  },
+  "plugins": [
+    {
+      "name": "prompt-master",
+      "source": "./"
+    }
+  ],
+  "description": "Haidar's own Claude mods"
+}
